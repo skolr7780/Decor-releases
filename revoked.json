@@ -1,0 +1,13 @@
+{
+  "payload": {
+    "product": "mhc-curtains-furniture-erp",
+    "updatedAt": "2026-12-21T03:27:23.438Z",
+    "revokedLicenseIds": [
+      "lic_1797823400220_d2bf9b2e"
+    ],
+    "revokedDeviceHashes": [
+      "17F7B22ED489465B"
+    ]
+  },
+  "signature": "G5MzzDGmfhuYwAkfc6TNicOkEURq9V+8wyIv/664knuP5lazMhxNl2B2PKp7862vpRpTyI03bh1Tks6Z3+jLAw=="
+}
