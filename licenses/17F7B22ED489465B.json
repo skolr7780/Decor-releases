@@ -1,12 +1,12 @@
 {
   "payload": {
-    "licenseId": "lic_1797823400220_d2bf9b2e",
+    "licenseId": "lic_1797823715083_671f6e06",
     "product": "mhc-curtains-furniture-erp",
     "deviceHash": "17F7B22ED489465B",
-    "shopLabel": "نسخة المالك (جهاز التطوير)",
-    "plan": "lifetime",
-    "issuedAt": "2026-12-21T03:23:20.223Z",
+    "shopLabel": "تست",
+    "plan": "annual",
+    "issuedAt": "2026-12-21T03:28:35.083Z",
     "expiresAt": "2027-12-21T23:59:59.999Z"
   },
-  "signature": "LUsdWlVc9UtiqIur/AK/PsIcUb4kz4OhIaG/TnBRWz8A4AEHeASgVwrOw1Wgo0TsQ4jGIo2yDAOrRCl+QkQbCw=="
+  "signature": "kyCNF2IrU1rSRfoKUb0LAsUZ6QPbC9VpRVy66AosjsZil78v9ZRU1Ks2569B+bMAYsY+lJN4nIAeCYxm3FP7Aw=="
 }
